@@ -1,1 +1,2 @@
-Welcome to the thesis_eeg wiki!
+## Current Bugs
+- The 'delete faulty epochs' in the function `prepare_Signal` is not working currently. Somehow this produces too many NaN Values afterwards. Most of the frequency features are getting NaN's even though I replace all NaN's with zeroes...
