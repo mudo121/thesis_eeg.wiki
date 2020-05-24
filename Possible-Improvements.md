@@ -1,3 +1,4 @@
 - Outlier detection could be improved. So far it is only a simple threshold function
+- Maybe make use of the yasa artificat rejection algorithm from [here](https://github.com/raphaelvallat/yasa/blob/master/notebooks/13_artifact_rejection.ipynb)
 - Extract more Features (e.g. easily Entropy Features with the function from [here](https://github.com/forrestbao/pyeeg/blob/master/pyeeg/entropy.py)
 - Improve the `prepare_signal` Pipeline. Because of the SlidingWindow Transformer (based on [yasa](https://github.com/raphaelvallat/yasa) the result is a 3D-numpy Array. However when I started, I used to do everything with panda Dataframes. Therefore the Reuslt is getting now converted into a series of Dataframes (which takes quite long). The following steps in this pipeline may could be done as well if the Data is always a 3-D Numpy Array. This would require a lot a coding, but could improve the speed a lot (because this pipeline is a bit time consuming).
