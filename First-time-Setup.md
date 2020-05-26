@@ -1,10 +1,13 @@
-## Getting Started
-- Prepare Workspace
+- Prepare Workspace (recommended)
   - Install [Anaconda](https://www.anaconda.com/products/individual)
-  - Create enviorment from file: `conda env create -f environment.yml` (use this [environment.yaml](environment.yml)) (Does'nt work for now...)
-  - Install the conda enviorment into jupyter: `python -m ipykernel install --user --name myenv --display-name "Python (myenv)"` (more infos [here](https://ipython.readthedocs.io/en/stable/install/kernel_install.html))
-- Clone this Repo on to your pc - (Optionally use the GitHub Software)
-- Download the EEG Data from [here](https://1drv.ms/u/s!AuIx_mQRobFA1g8FMEXZBfbdnIgg?e=nMWSxN)
+  - Create environment from file: `conda env create -f environment.yml` (use this [environment.yaml](environment.yml)) 
+  - Install the conda environment into jupyter: `python -m ipykernel install --user --name ml --display-name "ml"` (more infos [here](https://ipython.readthedocs.io/en/stable/install/kernel_install.html))
+
+- Make a directory structure like this:
+  - `./thesis_eeg/ ` - clone this repo into that folder (the folder thesis_eeg gets automatically created)
+  - `./eeg_data/eeg_data_online` - Copy everything from [here](https://1drv.ms/u/s!AuIx_mQRobFA1g8FMEXZBfbdnIgg?e=nMWSxN) into that folder
+
+
 - Start Coding
   - Open a anconda powershell
   - Activate your enviorment: `conda activate yourEnv`
