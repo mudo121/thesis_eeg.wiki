@@ -1,6 +1,6 @@
 - Prepare Workspace (recommended)
   - Install [Anaconda](https://www.anaconda.com/products/individual)
-  - Create environment from file: `conda env create -f environment.yml` (use this [environment.yaml](environment.yml)) 
+  - Create environment from file: `conda env create -f environment.yml` (use this [environment.yaml](environment.yml)) This will create an environment named 'ml'
   - Install the conda environment into jupyter: `python -m ipykernel install --user --name ml --display-name "ml"` (more infos [here](https://ipython.readthedocs.io/en/stable/install/kernel_install.html))
 
 - Make a directory structure like this:
