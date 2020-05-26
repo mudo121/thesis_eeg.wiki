@@ -15,4 +15,5 @@
    - Change Directory where you want to start jupyter lab: `cd /path/to/dir` (e.g. choose the dir, which you created in step 2)
    - Start Jupyter Lab, by entering `jupyter lab` into the shell
    - Create your own Notebook with the correct environment in your work folder
-   - 
+
+Click [here](https://github.com/mudo121/thesis_eeg/wiki/Jupyter-Notebook-Basics-for-using-existing-Functions) to know, how to load some EEG Data!
