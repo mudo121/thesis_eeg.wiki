@@ -1,6 +1,6 @@
 ## Notebook Basics
 ### Local Imports
-With this code you can locally import other functions
+With this code you can locally import other functions in jupyter. If you use a normal python file, then you can import other classes like any other local import
 ```
 # Imports
 import os, sys
