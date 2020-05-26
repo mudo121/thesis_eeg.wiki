@@ -1,10 +1,8 @@
 1. Prepare Workspace (recommended)
    - Install [Anaconda](https://www.anaconda.com/products/individual)
-   - Create environment from file: `conda env create -f environment.yml` (use this [environment.yaml](../blob/master/environment.yml)) This will create an environment named 'ml'
+   - Create environment from file: `conda env create -f environment.yml` (use this [environment.yaml](../blob/master/environment.yml)) This will create an environment named 'ml'. The environment will include all packages, which have been used in the project.
 
-
-
-   - Install the conda environment into jupyter: `python -m ipykernel install --user --name ml --display-name "ml"` (more infos [here](https://ipython.readthedocs.io/en/stable/install/kernel_install.html))
+   - Install the conda environment into jupyter: `python -m ipykernel install --user --name ml --display-name "ml"` (more infos [here](https://ipython.readthedocs.io/en/stable/install/kernel_install.html)) This step is important, to see the created environment in jupyter
 
 1. Make a directory with a structure like this:
    - `./thesis_eeg/ ` - clone this repo into that folder (the folder thesis_eeg gets automatically created, if you use git clone)
@@ -13,7 +11,7 @@
 
 
 1. Create your first Jupyter Notebook
-   - Open a anconda powershell
+   - Open a anaconda power shell
    - Activate your environment: `conda activate ml` (or the environment you use)
    - Change Directory where you want to start jupyter lab: `cd /path/to/dir` (e.g. choose the dir, which you created in step 2)
    - Start Jupyter Lab, by entering `jupyter lab` into the shell
