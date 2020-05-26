@@ -7,7 +7,7 @@ import os, sys
 
 # to enable local imports
 module_path = os.path.abspath('../thesis_eeg/code')
-#module_path = os.path.abspath('/code') # Use this or the other module_path depending from where you start your notebook
+#module_path = os.path.abspath('code') # Use this or the other module_path depending from where you start your notebook
 #module_path = os.path.abspath('../code')
 print(module_path)
 if module_path not in sys.path:
