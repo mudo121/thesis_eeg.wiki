@@ -33,3 +33,5 @@ This functions has 3 Parameters:
 - splitData (bool): True -> Splits the Data already in Train and Test Data
 - test_size (float): 0.3 -> If splitData is true then 30% of the data will be test data
 - shuffle (bool): If True, it will shuffle the data
+
+See the [example Notebook](../blob/master/example_notebook.ipynb) for more info!
