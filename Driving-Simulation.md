@@ -7,6 +7,10 @@ For the driving simulation the [OpenDS](https://opends.dfki.de/) Version 4.5 has
 - Head Up display installieren
 - Screenshots / Bilder von der Strecke und vom Fahrsimulator erstellen
 
+## Startup
+- Start all 3 PCs
+- Start Sim2Can (close the already opened one) + gegenseite starten
+
 ### OpenDS Key Mapping
 - 'R' - Reset 
 - 'W' - Toggle
